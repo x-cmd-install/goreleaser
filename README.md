@@ -14,11 +14,11 @@ x install goreleaser
 
 ## Code insight
 
-Total: **112,601** lines of code across **478** files in the top 5 languages.
+Total: **112,736** lines of code across **478** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 93,832 | 2,890 | 10,165 | 413 |
+| Go | 93,967 | 2,892 | 10,185 | 413 |
 | Json | 15,438 | 0 | 1 | 14 |
 | Yaml | 1,117 | 82 | 121 | 34 |
 | Html | 690 | 19 | 15 | 13 |
@@ -26,7 +26,7 @@ Total: **112,601** lines of code across **478** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.8 / 10**
+Overall score: **8.7 / 10**
 
 Lowest-scoring checks:
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.21.0-72df2a65-nightly` (2026-11-20)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-02
 - **Assets in release**: 55
 
 ## Popularity
 
-- **Stars**: 16,169 · **Forks**: 1,210 · **Open issues**: 1,862 · **Contributors**: 519
+- **Stars**: 16,171 · **Forks**: 1,211 · **Open issues**: 1,863 · **Contributors**: 518
 
 ## Totals (cumulative)
 
-- **Releases**: 608 · **Merged PRs**: 4149 · **Open PRs**: 28 · **Closed issues**: 1854 · **Open issues**: 8 · **Commits**: 8309
+- **Releases**: 608 · **Merged PRs**: 4149 · **Open PRs**: 30 · **Closed issues**: 1854 · **Open issues**: 9 · **Commits**: 8310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 9 | 64 | 21 | 5 | 3 | 61 |
-| last60d | 2026-10-02 | 11 | 117 | 24 | 12 | 3 | 136 |
-| 90d | 2026-09-02 | 13 | 218 | 26 | 212 | 3 | 182 |
-| last180d | 2026-06-04 | 16 | 377 | 27 | 235 | 3 | 445 |
-| 360d | 2025-12-06 | 30 | 598 | 27 | 284 | 3 | 1009 |
-| last720d | 2024-12-11 | 54 | 1199 | 27 | 357 | 4 | 2145 |
+| 30d | 2026-11-02 | 9 | 61 | 23 | 5 | 3 | 62 |
+| last60d | 2026-10-03 | 11 | 117 | 26 | 12 | 4 | 137 |
+| 90d | 2026-09-03 | 13 | 214 | 28 | 212 | 4 | 183 |
+| last180d | 2026-06-05 | 16 | 373 | 29 | 235 | 4 | 446 |
+| 360d | 2025-12-07 | 30 | 598 | 29 | 284 | 4 | 1010 |
+| last720d | 2024-12-12 | 54 | 1196 | 29 | 356 | 5 | 2132 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:40:32Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:47:34Z._
