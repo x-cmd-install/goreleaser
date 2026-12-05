@@ -2,8 +2,8 @@
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.12.0
-  origversion: 2.12.0-1~ops2deb
+  version: 2.12.6
+  origversion: 2.12.6-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -11,8 +11,8 @@
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.11.1
-  origversion: 2.11.1-1~ops2deb
+  version: 2.12.5
+  origversion: 2.12.5-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -20,8 +20,8 @@
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.11.0
-  origversion: 2.11.0-1~ops2deb
+  version: 2.12.4
+  origversion: 2.12.4-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -29,8 +29,39 @@
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.12.1
-  origversion: 2.12.1-1~ops2deb
+  version: 2.12.3
+  origversion: 2.12.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: goreleaser
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.18.2
+  origversion: 2.18.2_1
+  status: outdated
+  summary: Deliver Go binaries as fast and easily as possible
+  maintainers:
+    - maldridge@voidlinux.org
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.20.2
+  origversion: 2.20.2-1~ops2deb
+  status: outdated
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.20.1
+  origversion: 2.20.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -38,11 +69,174 @@
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.11.2
-  origversion: 2.11.2-1~ops2deb
+  version: 2.20.0
+  origversion: 2.20.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.19.0
+  origversion: 2.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.18.3
+  origversion: 2.18.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.18.2
+  origversion: 2.18.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.18.1
+  origversion: 2.18.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.18.0
+  origversion: 2.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.17.1
+  origversion: 2.17.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.16.0
+  origversion: 2.16.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.15.4
+  origversion: 2.15.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.3
+  origversion: 2.14.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.2
+  origversion: 2.14.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.1
+  origversion: 2.14.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.0
+  origversion: 2.14.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.13.3
+  origversion: 2.13.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.13.2
+  origversion: 2.13.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.13.1
+  origversion: 2.13.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.13.0
+  origversion: 2.13.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.12.7
+  origversion: 2.12.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: termux
+  srcname: goreleaser
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.20.4
+  origversion: null
+  status: newest
+  summary: Deliver Go binaries as fast and easily as possible
+  maintainers:
+    - gouranga.das.khulna@gmail.com
 - repo: alt_p11
   srcname: goreleaser
   binnames:
@@ -100,8 +294,8 @@
   srcname: goreleaser-bin
   binname: goreleaser-bin
   visiblename: goreleaser-bin
-  version: 2.20.3
-  origversion: 2.20.3-1
+  version: 2.20.4
+  origversion: 2.20.4-1
   status: newest
   summary: Release engineering, simplified
   maintainers:
@@ -114,8 +308,17 @@
   visiblename: GoReleaser
   version: 2.20.3
   origversion: null
-  status: newest
+  status: outdated
   summary: GoReleaser – Deliver Go binaries as fast and easily as possible
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.17.0
+  origversion: 2.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: freebsd
   srcname: devel/goreleaser
   binname: goreleaser
@@ -131,7 +334,7 @@
 - repo: homebrew
   srcname: goreleaser
   visiblename: goreleaser
-  version: 2.20.3
+  version: 2.20.4
   origversion: null
   status: newest
   summary: Deliver Go binaries as fast and easily as possible
@@ -148,7 +351,7 @@
   visiblename: goreleaser
   version: 2.20.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Deliver Go binaries as fast and easily as possible
   maintainers:
     - herbygillot@github
@@ -256,6 +459,21 @@
     - carlos@becker.software
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: goreleaser
+  visiblename: goreleaser
+  version: 2.20.1
+  origversion: null
+  status: outdated
+  summary: Deliver Go binaries as fast and easily as possible
+  maintainers:
+    - rob@sarcasticadmin.com
+    - techknowlogick@gitea.com
+    - carlos@becker.software
+    - hello@anthonyrabbito.com
+    - dymkod@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: goreleaser
   visiblename: goreleaser
@@ -291,288 +509,74 @@
     - goreleaser-debuginfo
     - goreleaser-debugsource
   visiblename: goreleaser
-  version: 2.20.0
-  origversion: 2.20.0-1.1
+  version: 2.20.3
+  origversion: 2.20.3-1.1
   status: outdated
   summary: CLI tool for release engineering in Go, Rust, Zig and TypeScript
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: goreleaser
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: outdated
-  summary: Deliver Go binaries as fast and easily as possible
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.20.3
+  version: 2.20.4
   origversion: null
   status: newest
   licenses:
     - MIT
-- repo: termux
-  srcname: goreleaser
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.20.3
-  origversion: null
-  status: newest
-  summary: Deliver Go binaries as fast and easily as possible
-  maintainers:
-    - gouranga.das.khulna@gmail.com
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: goreleaser
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.18.2
-  origversion: 2.18.2_1
-  status: outdated
-  summary: Deliver Go binaries as fast and easily as possible
-  maintainers:
-    - maldridge@voidlinux.org
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.20.2
-  origversion: 2.20.2-1~ops2deb
-  status: outdated
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.20.1
-  origversion: 2.20.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.20.0
-  origversion: 2.20.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.19.0
-  origversion: 2.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.18.3
-  origversion: 2.18.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.18.2
-  origversion: 2.18.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.18.1
-  origversion: 2.18.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.18.0
-  origversion: 2.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.17.1
-  origversion: 2.17.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.17.0
-  origversion: 2.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.16.0
-  origversion: 2.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.15.4
-  origversion: 2.15.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.3
-  origversion: 2.14.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.2
-  origversion: 2.14.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.1
-  origversion: 2.14.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.0
-  origversion: 2.14.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.13.3
-  origversion: 2.13.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.13.2
-  origversion: 2.13.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.13.1
-  origversion: 2.13.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.13.0
-  origversion: 2.13.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.12.7
-  origversion: 2.12.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.12.6
-  origversion: 2.12.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.12.5
-  origversion: 2.12.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.12.4
-  origversion: 2.12.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.12.3
-  origversion: 2.12.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: devops
   binname: goreleaser
   visiblename: goreleaser
   version: 2.12.2
   origversion: 2.12.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.12.1
+  origversion: 2.12.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.12.0
+  origversion: 2.12.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.11.2
+  origversion: 2.11.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.11.1
+  origversion: 2.11.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.11.0
+  origversion: 2.11.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -752,7 +756,7 @@
   visiblename: GoReleaser
   version: 2.20.3
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI tool for release engineering
   licenses:
     - MIT License
