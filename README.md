@@ -26,7 +26,7 @@ Total: **114,798** lines of code across **482** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.7 / 10**
+Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,208 · **Forks**: 1,230 · **Open issues**: 1,872 · **Contributors**: 523
+- **Stars**: 16,210 · **Forks**: 1,230 · **Open issues**: 1,873 · **Contributors**: 523
 
 ## Totals (cumulative)
 
-- **Releases**: 611 · **Merged PRs**: 4179 · **Open PRs**: 28 · **Closed issues**: 1857 · **Open issues**: 15 · **Commits**: 8346
+- **Releases**: 611 · **Merged PRs**: 4179 · **Open PRs**: 31 · **Closed issues**: 1857 · **Open issues**: 16 · **Commits**: 8346
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 11 | 62 | 17 | 6 | 9 | 67 |
-| last60d | 2026-10-12 | 13 | 131 | 24 | 11 | 10 | 154 |
-| 90d | 2026-09-12 | 15 | 178 | 25 | 17 | 10 | 207 |
-| last180d | 2026-06-14 | 19 | 399 | 27 | 238 | 10 | 471 |
-| 360d | 2025-12-16 | 32 | 623 | 27 | 284 | 10 | 1041 |
-| last720d | 2024-12-21 | 56 | 1212 | 27 | 356 | 11 | 2144 |
+| 30d | 2026-11-12 | 10 | 58 | 20 | 6 | 9 | 67 |
+| last60d | 2026-10-13 | 13 | 127 | 27 | 11 | 11 | 154 |
+| 90d | 2026-09-13 | 15 | 177 | 28 | 17 | 11 | 207 |
+| last180d | 2026-06-15 | 19 | 399 | 30 | 238 | 11 | 471 |
+| 360d | 2025-12-17 | 32 | 623 | 30 | 284 | 11 | 1041 |
+| last720d | 2024-12-22 | 56 | 1212 | 30 | 355 | 12 | 2144 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:26:01Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:58:50Z._
