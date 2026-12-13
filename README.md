@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,210 · **Forks**: 1,230 · **Open issues**: 1,873 · **Contributors**: 523
+- **Stars**: 16,214 · **Forks**: 1,233 · **Open issues**: 1,873 · **Contributors**: 523
 
 ## Totals (cumulative)
 
-- **Releases**: 611 · **Merged PRs**: 4179 · **Open PRs**: 31 · **Closed issues**: 1857 · **Open issues**: 16 · **Commits**: 8346
+- **Releases**: 611 · **Merged PRs**: 4179 · **Open PRs**: 33 · **Closed issues**: 1857 · **Open issues**: 16 · **Commits**: 8346
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 10 | 58 | 20 | 6 | 9 | 67 |
-| last60d | 2026-10-13 | 13 | 127 | 27 | 11 | 11 | 154 |
-| 90d | 2026-09-13 | 15 | 177 | 28 | 17 | 11 | 207 |
-| last180d | 2026-06-15 | 19 | 399 | 30 | 238 | 11 | 471 |
-| 360d | 2025-12-17 | 32 | 623 | 30 | 284 | 11 | 1041 |
-| last720d | 2024-12-22 | 56 | 1212 | 30 | 355 | 12 | 2144 |
+| 30d | 2026-11-13 | 9 | 55 | 22 | 6 | 9 | 53 |
+| last60d | 2026-10-14 | 13 | 127 | 29 | 11 | 11 | 149 |
+| 90d | 2026-09-14 | 15 | 177 | 30 | 17 | 11 | 182 |
+| last180d | 2026-06-16 | 19 | 399 | 32 | 238 | 11 | 457 |
+| 360d | 2025-12-18 | 32 | 622 | 32 | 284 | 11 | 1021 |
+| last720d | 2024-12-23 | 56 | 1210 | 32 | 355 | 12 | 2144 |
 
 ## Release assets
 
@@ -124,6 +124,18 @@ Lowest-scoring checks:
 | [goreleaser_Windows_x86_64.zip](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip) | 28.7 MiB | `native/win/x64` |
 | [goreleaser_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip.sbom.json) | 541.5 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **76** distros on [repology.org](https://repology.org/project/goreleaser). **5** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.14.0` | ⚠️ outdated |
+| Homebrew | `2.20.6` | ✅ latest |
+| Nix unstable | `2.20.3` | ⚠️ outdated |
+| Void | `2.18.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.20.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `goreleaser` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -133,4 +145,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:58:50Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:43:25Z._

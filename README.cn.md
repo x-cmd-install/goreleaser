@@ -47,22 +47,22 @@ x install goreleaser
 
 ## 流行度
 
-- **Star**: 16,210 · **Fork**: 1,230 · **开放 issue**: 1,873 · **贡献者**: 523
+- **Star**: 16,214 · **Fork**: 1,233 · **开放 issue**: 1,873 · **贡献者**: 523
 
 ## 累计统计
 
-- **发布数**: 611 · **已合并 PR**: 4179 · **开放 PR**: 31 · **已关闭 issue**: 1857 · **开放 issue**: 16 · **提交数**: 8346
+- **发布数**: 611 · **已合并 PR**: 4179 · **开放 PR**: 33 · **已关闭 issue**: 1857 · **开放 issue**: 16 · **提交数**: 8346
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 10 | 58 | 20 | 6 | 9 | 67 |
-| last60d | 2026-10-13 | 13 | 127 | 27 | 11 | 11 | 154 |
-| 90d | 2026-09-13 | 15 | 177 | 28 | 17 | 11 | 207 |
-| last180d | 2026-06-15 | 19 | 399 | 30 | 238 | 11 | 471 |
-| 360d | 2025-12-17 | 32 | 623 | 30 | 284 | 11 | 1041 |
-| last720d | 2024-12-22 | 56 | 1212 | 30 | 355 | 12 | 2144 |
+| 30d | 2026-11-13 | 9 | 55 | 22 | 6 | 9 | 53 |
+| last60d | 2026-10-14 | 13 | 127 | 29 | 11 | 11 | 149 |
+| 90d | 2026-09-14 | 15 | 177 | 30 | 17 | 11 | 182 |
+| last180d | 2026-06-16 | 19 | 399 | 32 | 238 | 11 | 457 |
+| 360d | 2025-12-18 | 32 | 622 | 32 | 284 | 11 | 1021 |
+| last720d | 2024-12-23 | 56 | 1210 | 32 | 355 | 12 | 2144 |
 
 ## Release 资产
 
@@ -124,6 +124,18 @@ x install goreleaser
 | [goreleaser_Windows_x86_64.zip](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip) | 28.7 MiB | `native/win/x64` |
 | [goreleaser_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip.sbom.json) | 541.5 KiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/goreleaser) 上共有 **76** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**21** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.14.0` | ⚠️ outdated |
+| Homebrew | `2.20.6` | ✅ latest |
+| Nix unstable | `2.20.3` | ⚠️ outdated |
+| Void | `2.18.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.20.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 goreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `goreleaser` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -133,4 +145,4 @@ goreleaser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:58:51Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:43:27Z._
