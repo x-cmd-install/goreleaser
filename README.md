@@ -14,11 +14,11 @@ x install goreleaser
 
 ## Code insight
 
-Total: **114,798** lines of code across **482** files in the top 5 languages.
+Total: **114,800** lines of code across **482** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 95,865 | 2,934 | 10,383 | 415 |
+| Go | 95,867 | 2,934 | 10,383 | 415 |
 | Json | 15,444 | 0 | 1 | 14 |
 | Yaml | 1,118 | 82 | 121 | 34 |
 | Html | 846 | 18 | 25 | 15 |
@@ -26,11 +26,11 @@ Total: **114,798** lines of code across **482** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.6 / 10**
+Overall score: **8.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 8/22 approved changesets -- score normalized to 3
+- **Code-Review** (2/10) — Found 5/19 approved changesets -- score normalized to 2
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.21.0-6c40150d9-nightly` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-14
 - **Assets in release**: 55
 
 ## Popularity
 
-- **Stars**: 16,214 · **Forks**: 1,233 · **Open issues**: 1,873 · **Contributors**: 523
+- **Stars**: 16,218 · **Forks**: 1,232 · **Open issues**: 1,872 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 611 · **Merged PRs**: 4179 · **Open PRs**: 33 · **Closed issues**: 1857 · **Open issues**: 16 · **Commits**: 8346
+- **Releases**: 611 · **Merged PRs**: 4184 · **Open PRs**: 30 · **Closed issues**: 1857 · **Open issues**: 15 · **Commits**: 8351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 9 | 55 | 22 | 6 | 9 | 53 |
-| last60d | 2026-10-14 | 13 | 127 | 29 | 11 | 11 | 149 |
-| 90d | 2026-09-14 | 15 | 177 | 30 | 17 | 11 | 182 |
-| last180d | 2026-06-16 | 19 | 399 | 32 | 238 | 11 | 457 |
-| 360d | 2025-12-18 | 32 | 622 | 32 | 284 | 11 | 1021 |
-| last720d | 2024-12-23 | 56 | 1210 | 32 | 355 | 12 | 2144 |
+| 30d | 2026-11-14 | 9 | 56 | 19 | 6 | 8 | 58 |
+| last60d | 2026-10-15 | 13 | 132 | 26 | 11 | 10 | 154 |
+| 90d | 2026-09-15 | 15 | 171 | 27 | 18 | 10 | 187 |
+| last180d | 2026-06-17 | 19 | 404 | 29 | 239 | 10 | 462 |
+| 360d | 2025-12-19 | 32 | 622 | 29 | 285 | 10 | 1026 |
+| last720d | 2024-12-24 | 56 | 1214 | 29 | 356 | 11 | 2145 |
 
 ## Release assets
 
@@ -124,18 +124,6 @@ Lowest-scoring checks:
 | [goreleaser_Windows_x86_64.zip](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip) | 28.7 MiB | `native/win/x64` |
 | [goreleaser_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip.sbom.json) | 541.5 KiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **76** distros on [repology.org](https://repology.org/project/goreleaser). **5** are ✅ on the latest upstream release, **21** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.14.0` | ⚠️ outdated |
-| Homebrew | `2.20.6` | ✅ latest |
-| Nix unstable | `2.20.3` | ⚠️ outdated |
-| Void | `2.18.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.20.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `goreleaser` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -145,4 +133,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:43:25Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:45:36Z._
