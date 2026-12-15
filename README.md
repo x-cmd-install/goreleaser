@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.21.0-6c40150d9-nightly` (2026-12-10)
+- **Latest**: `v2.21.0-7e81ddfe7-nightly` (2026-12-10)
 - **Last commit**: 2026-12-14
 - **Assets in release**: 55
 
 ## Popularity
 
-- **Stars**: 16,218 · **Forks**: 1,232 · **Open issues**: 1,872 · **Contributors**: 525
+- **Stars**: 16,224 · **Forks**: 1,232 · **Open issues**: 1,873 · **Contributors**: 525
 
 ## Totals (cumulative)
 
-- **Releases**: 611 · **Merged PRs**: 4184 · **Open PRs**: 30 · **Closed issues**: 1857 · **Open issues**: 15 · **Commits**: 8351
+- **Releases**: 611 · **Merged PRs**: 4184 · **Open PRs**: 30 · **Closed issues**: 1858 · **Open issues**: 15 · **Commits**: 8351
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 9 | 56 | 19 | 6 | 8 | 58 |
-| last60d | 2026-10-15 | 13 | 132 | 26 | 11 | 10 | 154 |
-| 90d | 2026-09-15 | 15 | 171 | 27 | 18 | 10 | 187 |
-| last180d | 2026-06-17 | 19 | 404 | 29 | 239 | 10 | 462 |
-| 360d | 2025-12-19 | 32 | 622 | 29 | 285 | 10 | 1026 |
-| last720d | 2024-12-24 | 56 | 1214 | 29 | 356 | 11 | 2145 |
+| 30d | 2026-11-15 | 9 | 55 | 19 | 6 | 8 | 58 |
+| last60d | 2026-10-16 | 13 | 131 | 26 | 11 | 10 | 154 |
+| 90d | 2026-09-16 | 15 | 170 | 27 | 18 | 10 | 187 |
+| last180d | 2026-06-18 | 19 | 402 | 29 | 239 | 10 | 462 |
+| 360d | 2025-12-20 | 32 | 620 | 29 | 285 | 10 | 1026 |
+| last720d | 2024-12-25 | 56 | 1213 | 29 | 356 | 11 | 2144 |
 
 ## Release assets
 
@@ -133,4 +133,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:45:36Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:57:29Z._
