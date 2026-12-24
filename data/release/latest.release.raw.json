@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5271,
       "digest": "sha256:8eb18c440a5009e9c2c5961e1f227f482fe3e91e26e55665f2af6772beec40df",
-      "download_count": 771,
+      "download_count": 10463,
       "created_at": "2026-12-22T17:22:08Z",
       "updated_at": "2026-12-22T17:22:09Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10116,
       "digest": "sha256:e7db4b3b3c549c8fe81bfbae9f2af4d03f23f3c9bc30c1c04719cde9a7669650",
-      "download_count": 160,
+      "download_count": 795,
       "created_at": "2026-12-22T17:22:08Z",
       "updated_at": "2026-12-22T17:22:08Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 25553579,
       "digest": "sha256:8d409c6253d70370edb6b965ed36a973b5b701270621952c7feb314ebdc4f5e9",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-22T17:21:55Z",
       "updated_at": "2026-12-22T17:21:57Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser-2.20.7-1-aarch64.pkg.tar.zst"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 26239701,
       "digest": "sha256:d8fb2ff5df8dce6068cd4bc72783a0ce863e2a12763b2c2f0a777109b23771ac",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T17:21:51Z",
       "updated_at": "2026-12-22T17:21:52Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser-2.20.7-1-armv7h.pkg.tar.zst"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 28497065,
       "digest": "sha256:fe3bf656c2d3f507becbada4e1f062afe950741120d825b130b045cf1032e9e9",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T17:21:53Z",
       "updated_at": "2026-12-22T17:21:55Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser-2.20.7-1-x86_64.pkg.tar.zst"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 28350963,
       "digest": "sha256:83d4ce98adab8799627866e745c5afe695d0b361802d1f79e3de16ea4eb8da6e",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-22T17:21:44Z",
       "updated_at": "2026-12-22T17:21:58Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser-2.20.7-1.armv7hl.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30304979,
       "digest": "sha256:a67a5c068c8eebc823b42afe68ed5a5d1e317fa8947f44f66f1aba3ca587ab40",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-22T17:21:47Z",
       "updated_at": "2026-12-22T17:21:49Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser-2.20.7-1.x86_64.rpm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 27615276,
       "digest": "sha256:803e608392c546717f522821da9836b6eacbe402d1b07ce90ef6ba93551a469a",
-      "download_count": 13,
+      "download_count": 21,
       "created_at": "2026-12-22T17:21:21Z",
       "updated_at": "2026-12-22T17:21:23Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_aarch64.apk"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 29436408,
       "digest": "sha256:0ce5e779319b52c0bc4363fe6d4af534558c00c9a199c03ed06880a726b6ac7b",
-      "download_count": 17,
+      "download_count": 31,
       "created_at": "2026-12-22T17:21:33Z",
       "updated_at": "2026-12-22T17:21:35Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_amd64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 26526946,
       "digest": "sha256:74241424bc978279da793ad2872bc43f76e2f7563430509c0046a55f6c5b5c93",
-      "download_count": 9,
+      "download_count": 14,
       "created_at": "2026-12-22T17:21:33Z",
       "updated_at": "2026-12-22T17:21:35Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 28712850,
       "digest": "sha256:1cc39f32a6804cbb37e1380c607ca6d2544ccbe8c8be9b6aa278538d700b8ba8",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-22T17:21:26Z",
       "updated_at": "2026-12-22T17:21:28Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_armv7.apk"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 20233352,
       "digest": "sha256:028a33329a19d2ff73635584375d3fd479ec8caae6c4c3cacbfa43cdcf126a18",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T17:21:57Z",
       "updated_at": "2026-12-22T17:22:07Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_linux_amd64.flatpak"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 17193608,
       "digest": "sha256:61d6e7b13610f27a712f19089be2d0b9fe611ce4e5c8a2b98c8da499e6aca18b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T17:21:58Z",
       "updated_at": "2026-12-22T17:22:07Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_linux_arm64.flatpak"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 29030339,
       "digest": "sha256:67bc0d561bf514f5b114cca9d0bd59bfafb5c06bfcad1ed8c14915837a0b3579",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T17:21:29Z",
       "updated_at": "2026-12-22T17:21:30Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_loongarch64.apk"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 28008182,
       "digest": "sha256:a12036d7248b02630499944ec0a234a362a3686cdab366834ca284db20070791",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T17:21:22Z",
       "updated_at": "2026-12-22T17:21:41Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_ppc64.apk"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 29172097,
       "digest": "sha256:85538a1a8c5a7b0d688e263c9244aa99c005351fc18d3dea260bcffd07939fcb",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-22T17:21:26Z",
       "updated_at": "2026-12-22T17:21:31Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_riscv64.apk"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 30741562,
       "digest": "sha256:29becf1ae25d8645872d9c6eb28af4569ec241632924ab4cc23477cf931cc69d",
-      "download_count": 29,
+      "download_count": 72,
       "created_at": "2026-12-22T17:21:25Z",
       "updated_at": "2026-12-22T17:21:28Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_2.20.7_x86_64.apk"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 59207997,
       "digest": "sha256:d7cc3bf388f7e9cd5646fb5b24b3f16c88a830f59801195a9bad3a667ebf93ce",
-      "download_count": 95,
+      "download_count": 616,
       "created_at": "2026-12-22T17:21:18Z",
       "updated_at": "2026-12-22T17:21:23Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_all.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 28120736,
       "digest": "sha256:30d38311cc19305a727cba6f2ead250202d9e8842b26ff84d73b4a047e0d62fe",
-      "download_count": 146,
+      "download_count": 384,
       "created_at": "2026-12-22T17:21:13Z",
       "updated_at": "2026-12-22T17:21:24Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_arm64.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 31095713,
       "digest": "sha256:fa7a72b3d16ecedace04b1dbdf0a339ea75c817eb036b3701e4476a0c67b8942",
-      "download_count": 19,
+      "download_count": 46,
       "created_at": "2026-12-22T17:21:15Z",
       "updated_at": "2026-12-22T17:21:19Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_x86_64.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 26528940,
       "digest": "sha256:afd3adc9721a82a754d79bb0f5e9c985dd763e76b08fa055fcca4e3630585672",
-      "download_count": 115,
+      "download_count": 954,
       "created_at": "2026-12-22T17:21:07Z",
       "updated_at": "2026-12-22T17:21:10Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_arm64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 27606092,
       "digest": "sha256:0d6a9b7448da6828d5c6027eb9925991f62ce98756c05241d8f623cc80cfa8f6",
-      "download_count": 10,
+      "download_count": 14,
       "created_at": "2026-12-22T17:21:10Z",
       "updated_at": "2026-12-22T17:21:12Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_armv7.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 27534774,
       "digest": "sha256:eeee45e3002151fec180ac194ee9cee8d1d7a97fa1bf98a95cd27b082207dd37",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-22T17:21:10Z",
       "updated_at": "2026-12-22T17:21:12Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_i386.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 545486,
       "digest": "sha256:2dff2379869c219c84031d6ff7bd46af7e1796aa5d142e0e4c02aeb3c8c1c3cd",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T17:22:04Z",
       "updated_at": "2026-12-22T17:22:04Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_i386.tar.gz.sbom.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 27926178,
       "digest": "sha256:9d766430688e6f98863cc30795f15697862aa048d80bb10b3252ee30a29bdfbf",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-22T17:21:07Z",
       "updated_at": "2026-12-22T17:21:17Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_loong64.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 26458091,
       "digest": "sha256:8ef7b5c5443b137dcc8d555b0ce396ea25a5e09268322a45eb96476f9eb46e1f",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-22T17:21:12Z",
       "updated_at": "2026-12-22T17:21:14Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_ppc64.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 28105897,
       "digest": "sha256:a10a7ee96b2322ed327ce88177ea69865aeb18d87465d7ebe5e46aa5c707ee4d",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-22T17:21:07Z",
       "updated_at": "2026-12-22T17:21:10Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_riscv64.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 29440235,
       "digest": "sha256:64e922d54505a8ac65e01b8d494833092c28310c49f4601a41a9d5bc7cda8553",
-      "download_count": 1796,
+      "download_count": 15014,
       "created_at": "2026-12-22T17:21:17Z",
       "updated_at": "2026-12-22T17:21:20Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_x86_64.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 547651,
       "digest": "sha256:7ce444027f5ead16b5debcc1214a24bed156b8651bab9fd8e09a2ebf29a6bbf9",
-      "download_count": 11,
+      "download_count": 19,
       "created_at": "2026-12-22T17:22:07Z",
       "updated_at": "2026-12-22T17:22:08Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_x86_64.tar.gz.sbom.json"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 26773487,
       "digest": "sha256:ea64f5f95f9660d622527622f1e9dbda681513f773c549358d484740ff3003db",
-      "download_count": 44,
+      "download_count": 86,
       "created_at": "2026-12-22T17:21:15Z",
       "updated_at": "2026-12-22T17:21:17Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_arm64.zip"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 28942839,
       "digest": "sha256:90ee7ef81c44a67cc62abc181a89a0eb6353df28c4f9177d5b90df241fc94f6b",
-      "download_count": 44,
+      "download_count": 72,
       "created_at": "2026-12-22T17:21:07Z",
       "updated_at": "2026-12-22T17:21:09Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_i386.zip"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 30238940,
       "digest": "sha256:7c8eec455ecc93437efc4ce64c17d5f59a90f290f6b6c9b98cd91c94954d0c92",
-      "download_count": 153,
+      "download_count": 440,
       "created_at": "2026-12-22T17:21:11Z",
       "updated_at": "2026-12-22T17:21:13Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_x86_64.zip"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 555926,
       "digest": "sha256:098f990dc6deabb62e76cc2d9bb1bb4d5a4486380c50c9546d44b5ebde591b8c",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T17:22:04Z",
       "updated_at": "2026-12-22T17:22:05Z",
       "browser_download_url": "https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_x86_64.zip.sbom.json"
