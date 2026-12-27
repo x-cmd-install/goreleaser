@@ -1,3 +1,43 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: goreleaser
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: outdated
+  summary: Deliver Go binaries as fast and easily as possible
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: goreleaser
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.14.0
+  origversion: 2.14.0-2
+  status: outdated
+  summary: Deliver Go binaries as fast and easily as possible
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.17.1
+  origversion: 2.17.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: goreleaser
+  visiblename: goreleaser
+  version: 2.17.0
+  origversion: 2.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alt_p11
   srcname: goreleaser
   binnames:
@@ -101,9 +141,9 @@
   srcname: devel/goreleaser
   binname: goreleaser
   visiblename: goreleaser
-  version: 2.20.6
+  version: 2.20.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Deliver Go binaries as fast and easily as possible
   maintainers:
     - herbygillot@github
@@ -122,37 +162,6 @@
   summary: Deliver Go binaries as fast and easily as possible
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: goreleaser
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: outdated
-  summary: Deliver Go binaries as fast and easily as possible
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: goreleaser
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.14.0
-  origversion: 2.14.0-2
-  status: outdated
-  summary: Deliver Go binaries as fast and easily as possible
-  licenses:
-    - MIT
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.17.0
-  origversion: 2.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: nix_stable_24_05
   srcname: goreleaser
   visiblename: goreleaser
@@ -238,9 +247,9 @@
 - repo: nix_unstable
   srcname: goreleaser
   visiblename: goreleaser
-  version: 2.20.6
+  version: 2.20.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Deliver Go binaries as fast and easily as possible
   maintainers:
     - rob@sarcasticadmin.com
@@ -278,15 +287,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: wakemeops
-  subrepo: devops
-  binname: goreleaser
-  visiblename: goreleaser
-  version: 2.17.1
-  origversion: 2.17.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: scoop
   subrepo: main
   binname: goreleaser
@@ -308,6 +308,19 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Development
+- repo: vaur
+  srcname: goreleaser-bin
+  binname: goreleaser-bin
+  visiblename: goreleaser-bin
+  version: 2.20.7
+  origversion: 2.20.7-1
+  status: newest
+  summary: Release engineering, simplified
+  maintainers:
+    - ldez@aur
+    - caarlos0@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: goreleaser
