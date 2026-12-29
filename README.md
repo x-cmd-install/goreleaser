@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,222 · **Forks**: 1,250 · **Open issues**: 1,876 · **Contributors**: 542
+- **Stars**: 16,225 · **Forks**: 1,251 · **Open issues**: 1,876 · **Contributors**: 542
 
 ## Totals (cumulative)
 
-- **Releases**: 612 · **Merged PRs**: 4216 · **Open PRs**: 40 · **Closed issues**: 1859 · **Open issues**: 17 · **Commits**: 8385
+- **Releases**: 612 · **Merged PRs**: 4216 · **Open PRs**: 42 · **Closed issues**: 1859 · **Open issues**: 17 · **Commits**: 8385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 57 | 27 | 4 | 10 | 59 |
-| last60d | 2026-10-29 | 13 | 140 | 34 | 11 | 12 | 143 |
-| 90d | 2026-09-29 | 15 | 190 | 36 | 18 | 12 | 215 |
-| last180d | 2026-07-01 | 20 | 418 | 39 | 237 | 12 | 457 |
-| 360d | 2026-01-02 | 32 | 642 | 39 | 285 | 12 | 1042 |
-| last720d | 2025-01-07 | 56 | 1219 | 39 | 348 | 13 | 2118 |
+| 30d | 2026-11-29 | 9 | 57 | 29 | 4 | 10 | 59 |
+| last60d | 2026-10-30 | 13 | 139 | 36 | 11 | 12 | 143 |
+| 90d | 2026-09-30 | 15 | 190 | 38 | 18 | 12 | 215 |
+| last180d | 2026-07-02 | 20 | 417 | 41 | 237 | 12 | 457 |
+| 360d | 2026-01-03 | 32 | 642 | 41 | 285 | 12 | 1042 |
+| last720d | 2025-01-08 | 56 | 1218 | 41 | 347 | 13 | 2110 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:57:14Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:25:39Z._
