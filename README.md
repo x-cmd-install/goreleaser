@@ -26,7 +26,7 @@ Total: **116,488** lines of code across **482** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.1 / 10**
+Overall score: **8.9 / 10**
 
 Lowest-scoring checks:
 
@@ -40,28 +40,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.21.0-9f2247ad6-nightly` (2026-12-22)
-- **Last commit**: 2026-12-29
+- **Latest**: `v2.21.0-55104394f-nightly` (2026-12-22)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 55
 
 ## Popularity
 
-- **Stars**: 16,227 · **Forks**: 1,252 · **Open issues**: 1,876 · **Contributors**: 550
+- **Stars**: 16,230 · **Forks**: 1,256 · **Open issues**: 1,877 · **Contributors**: 551
 
 ## Totals (cumulative)
 
-- **Releases**: 612 · **Merged PRs**: 4230 · **Open PRs**: 36 · **Closed issues**: 1862 · **Open issues**: 14 · **Commits**: 8401
+- **Releases**: 612 · **Merged PRs**: 4231 · **Open PRs**: 39 · **Closed issues**: 1862 · **Open issues**: 15 · **Commits**: 8402
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 9 | 70 | 22 | 7 | 7 | 75 |
-| last60d | 2026-10-31 | 13 | 150 | 30 | 14 | 9 | 159 |
-| 90d | 2026-10-01 | 15 | 203 | 32 | 21 | 9 | 231 |
-| last180d | 2026-07-03 | 20 | 427 | 35 | 240 | 9 | 473 |
-| 360d | 2026-01-04 | 32 | 656 | 35 | 288 | 9 | 1058 |
-| last720d | 2025-01-09 | 56 | 1231 | 35 | 349 | 10 | 2124 |
+| 30d | 2026-12-01 | 9 | 70 | 25 | 7 | 8 | 76 |
+| last60d | 2026-11-01 | 13 | 146 | 33 | 13 | 10 | 160 |
+| 90d | 2026-10-02 | 15 | 199 | 35 | 20 | 10 | 232 |
+| last180d | 2026-07-04 | 20 | 424 | 38 | 239 | 10 | 474 |
+| 360d | 2026-01-05 | 32 | 657 | 38 | 288 | 10 | 1059 |
+| last720d | 2025-01-10 | 56 | 1229 | 38 | 348 | 11 | 2122 |
 
 ## Release assets
 
@@ -132,4 +132,4 @@ Install metadata for goreleaser lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:50:20Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:50:44Z._
